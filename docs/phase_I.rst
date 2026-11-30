@@ -22,7 +22,7 @@ Logistics
 
 ..
 
-* The benchmark is composed of an ensemble of six 10-minute periods with similar characteristics, as described below. You are expected to at least carry out a simulation of the average of all cases. If you model allows and you have the resources, you may also run the individual cases and submit those separately for analyses. 
+* The benchmark is composed of an ensemble of six 10-minute periods with similar characteristics, as described below. You are expected to at least carry out a simulation of the average of all cases. If your model allows and you have the resources, you may also run the individual cases and submit those separately in one file per case as described in the submission instructions. 
 
 
 Case Selection and Thresholds
@@ -90,6 +90,14 @@ The following meteorological conditions are observed at hub height (92 m) in the
      - 260.6
      - 261.3
      - 261.2
+   * - σ\ :sub:`Ψ,Wind` / °
+     - 4.1
+     - 5.0
+     - 3.2
+     - 5.0
+     - 5.0
+     - 4.1
+     - 4.4
    * - Ψ\ :sub:`OPUS1` / °
      - 260.3
      - 263.0
