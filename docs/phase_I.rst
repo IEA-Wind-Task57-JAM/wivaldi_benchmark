@@ -37,7 +37,7 @@ The benchmark cases are selected based on specific meteorological thresholds to 
    * - Wind Speed Threshold
      - 8 m/s < U < 10 m/s
    * - Wind Direction Sector
-     - 288.5° < Ψ < 262.5°
+     - 258.5° < Ψ < 262.5°
    * - Atmospheric Stability
      - \|dθ\| < 0.75 K / 100m
    * - Turbine Availability
@@ -137,6 +137,19 @@ The following meteorological conditions are observed at hub height (92 m) in the
      - 0.23
      - 0.31
      - 0.30
+
+
+Variable explanations:
+^^^^^^^^^^^^^^^^^^^^^^
+
+- **U**: Mean horizontal wind speed, defined as :math:`U = \sqrt{u^2 + v^2}` (in m/s).
+- **Ψ**\ :sub:`Wind`: Mean wind direction (in °).
+- **σ**\ :sub:`Ψ,Wind`: Standard deviation of the wind direction (in °).
+- **Ψ**\ :sub:`OPUS1`, **Ψ**\ :sub:`OPUS2`: Mean orientation / yaw angle (or measured direction) of OPUS1 and OPUS2 (in °).
+- **TI**: Turbulence intensity, defined as :math:`\mathrm{TI} = \sigma_U / \overline{U}` (in %).
+- **α**: Wind shear exponent (power-law / Hellmann exponent, dimensionless).
+- **dθ**: Vertical potential temperature gradient, indicating atmospheric stability (in K / 100 m).
+
 
 Inflow Data
 -----------
@@ -267,3 +280,16 @@ FAQ
  * For engineering models like PyWake, Floris or Foxes, there is the WiValdi_setup.json in the Zenodo repository.
 * How is yaw-misalignment defined?
  * Nacelle yaw misalignment angles corresponding to each turbine in the layout. The angle offset is specified in clockwise direction, i.e. Ψ\ :sub:`Wind`-Ψ\ :sub:`OPUS`.
+* How is TI defined?
+ * We are calculating TI from sonic anemometers, since those instruments resolve the broades range of turbulence, including small scales with a resolution of 10 Hz.
+
+.. math::
+
+   \begin{aligned}
+   U &= \sqrt{u^2 + v^2} \\
+   \mathrm{TI} &= \frac{\sigma_U}{\overline{U}}
+   \end{aligned}
+
+* Which range is used to calculate dθ?
+ * The value that is given in the overview table is calculated between 112m and 72m, i.e. hub height +-20m. We tried to give a value which is matching the other values at hub height. The temperature gradient is however not linear and depends on the range that you select for the calculation.
+
