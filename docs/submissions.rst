@@ -175,9 +175,6 @@ In addition we ask for the rotor thrust T (N) and torque Q (N m). Here both fiel
    * - th
      - potential temperature
      - :math:`\mathrm{K}`
-   * - TKESGS
-     - subgrid-scale turbulent kinetic energy
-     - :math:`\mathrm{m^2\,s^{-2}}`
    * - uu
      - Reynolds stress u'u' resolved and SGS (in two separate terms)
      - :math:`\mathrm{m^2\,s^{-2}}`
