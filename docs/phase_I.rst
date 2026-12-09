@@ -19,6 +19,7 @@ Logistics
 * :doc:`/turbine_model` description
 * :doc:`/submissions`
 * Submission NetCDF template: https://zenodo.org/records/23807317
+* Submission upload directory: 'https://syncandshare.desy.de/index.php/s/5zaScPqE8K7TFTD'
 
 ..
 
@@ -292,4 +293,10 @@ FAQ
 
 * Which range is used to calculate dθ?
  * The value that is given in the overview table is calculated between 112m and 72m, i.e. hub height +-20m. We tried to give a value which is matching the other values at hub height. The temperature gradient is however not linear and depends on the range that you select for the calculation.
-
+* Which resolution should the submitted data have?
+ * Please extrapolate/interpolate to a resolution of 2m for all data, the inflow, the rotor and the wake.
+* Where to upload the simulated data?
+ * Please use this link for uploading: 'https://syncandshare.desy.de/index.php/s/5zaScPqE8K7TFTD'
+ * If you have problems or prefer to create your own upload link, please let the benchmark leads know.
+* How to name the submission file? 
+ *  The file name should be ``IEA_WiValdi_ phasenr _ casenr _ solver _ contact .nc``, e.g. ``IEA_WiValdi_phase1_av_WRF_JohnDoe.nc``. 
