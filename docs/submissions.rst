@@ -24,7 +24,7 @@ You can download the file here: https://zenodo.org/records/23807317
 
 .. image:: images/output_format.png
 
- * Please use this link for uploading: 'https://syncandshare.desy.de/index.php/s/5zaScPqE8K7TFTD'
+* Please use this link for uploading: https://syncandshare.desy.de/index.php/s/5zaScPqE8K7TFTD
  * If you have problems or prefer to create your own upload link, please let the benchmark leads know.
 
 -----------------------------------------------
