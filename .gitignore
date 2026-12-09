@@ -6,3 +6,4 @@ docs/_build/
 # python build artifacts
 *.egg-info
 __pycache__/
+"docs/output_file_IEA.nc" 

@@ -164,43 +164,43 @@ Wind profile and potential temperature time-height plot up to 2000 m. On 21 Febr
 
 19.12.2025
 
-.. image:: images/202512191525_wind_diurnal.png
+.. image:: images/phase1/202512191525_wind_diurnal.png
   :width: 50%
-.. image:: images/20251219_theta_diurnal.png
+.. image:: images/phase1/20251219_theta_diurnal.png
   :width: 50%
 
 21.02.2026
 
-.. image:: images/202602211430_wind_diurnal_zx.png
+.. image:: images/phase1/202602211430_wind_diurnal_zx.png
   :width: 50%
-.. image:: images/20260221_theta_diurnal.png
+.. image:: images/phase1/20260221_theta_diurnal.png
   :width: 50%
 
 01.03.2026
 
-.. image:: images/202603010230_wind_diurnal_zx.png
+.. image:: images/phase1/202603010230_wind_diurnal_zx.png
   :width: 50%
-.. image:: images/20260301_theta_diurnal.png
+.. image:: images/phase1/20260301_theta_diurnal.png
   :width: 50%
 
 05.04.2026
 
-.. image:: images/202604051812_wind_diurnal.png
+.. image:: images/phase1/202604051812_wind_diurnal.png
   :width: 50%
-.. image:: images/20260405_theta_diurnal.png
+.. image:: images/phase1/20260405_theta_diurnal.png
   :width: 50%
 
 16.05.2026
 
-.. image:: images/202605161814_wind_diurnal.png
+.. image:: images/phase1/202605161814_wind_diurnal.png
   :width: 50%
-.. image:: images/20260516_theta_diurnal.png
+.. image:: images/phase1/20260516_theta_diurnal.png
   :width: 50%
 
 
 At the ground station of the microwave radiometer, we observe the following diurnal cycles:
 
-.. image:: images/ground_met_diurnal.png
+.. image:: images/phase1/ground_met_diurnal.png
   :width: 60%
 
 
@@ -221,32 +221,32 @@ The wind speed and wind direction profiles are constructed using a tiered approa
 
 This yields the following profiles up to 1000 m:
 
-.. image:: images/202512191525_wspeed_pro.png
+.. image:: images/phase1/202512191525_wspeed_pro.png
   :width: 30%
-.. image:: images/202602211430_wspeed_pro.png
+.. image:: images/phase1/202602211430_wspeed_pro.png
   :width: 30%
-.. image:: images/202602211610_wspeed_pro.png
+.. image:: images/phase1/202602211610_wspeed_pro.png
   :width: 30%
-.. image:: images/202603010230_wspeed_pro.png
+.. image:: images/phase1/202603010230_wspeed_pro.png
   :width: 30%
-.. image:: images/202604051812_wspeed_pro.png
+.. image:: images/phase1/202604051812_wspeed_pro.png
   :width: 30%
-.. image:: images/202605161814_wspeed_pro.png
+.. image:: images/phase1/202605161814_wspeed_pro.png
   :width: 30%
 
 In the rotor layer, including turbulence as error bars, interpolated from mast sonics and cup anemometers:
 
-.. image:: images/202512191525_wspeed_pro_rotor.png
+.. image:: images/phase1/202512191525_wspeed_pro_rotor.png
   :width: 30%
-.. image:: images/202602211430_wspeed_pro_rotor.png
+.. image:: images/phase1/202602211430_wspeed_pro_rotor.png
   :width: 30%
-.. image:: images/202602211610_wspeed_pro_rotor.png
+.. image:: images/phase1/202602211610_wspeed_pro_rotor.png
   :width: 30%
-.. image:: images/202603010230_wspeed_pro_rotor.png
+.. image:: images/phase1/202603010230_wspeed_pro_rotor.png
   :width: 30%
-.. image:: images/202604051812_wspeed_pro_rotor.png
+.. image:: images/phase1/202604051812_wspeed_pro_rotor.png
   :width: 30%
-.. image:: images/202605161814_wspeed_pro_rotor.png
+.. image:: images/phase1/202605161814_wspeed_pro_rotor.png
   :width: 30%
 
 
@@ -262,7 +262,7 @@ Combined profiles
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 For a single case-study simulation, we suggest an averaged profile of all cases. The spread and the averaged profile is shown here:
 
-.. image:: images/profiles_combined.png
+.. image:: images/phase1/profiles_combined.png
   :width: 80%
 
 The data can be found in the file: *phase1_average_profile.nc*
