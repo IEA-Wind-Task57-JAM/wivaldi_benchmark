@@ -164,43 +164,43 @@ Wind profile and potential temperature time-height plot up to 2000 m. On 21 Febr
 
 19.12.2025
 
-.. image:: images/phase1/202512191525_wind_diurnal.png
+.. image:: images/202512191525_wind_diurnal.png
   :width: 50%
-.. image:: images/phase1/20251219_theta_diurnal.png
+.. image:: images/20251219_theta_diurnal.png
   :width: 50%
 
 21.02.2026
 
-.. image:: images/phase1/202602211430_wind_diurnal_zx.png
+.. image:: images/202602211430_wind_diurnal_zx.png
   :width: 50%
-.. image:: images/phase1/20260221_theta_diurnal.png
+.. image:: images/20260221_theta_diurnal.png
   :width: 50%
 
 01.03.2026
 
-.. image:: images/phase1/202603010230_wind_diurnal_zx.png
+.. image:: images/202603010230_wind_diurnal_zx.png
   :width: 50%
-.. image:: images/phase1/20260301_theta_diurnal.png
+.. image:: images/20260301_theta_diurnal.png
   :width: 50%
 
 05.04.2026
 
-.. image:: images/phase1/202604051812_wind_diurnal.png
+.. image:: images/202604051812_wind_diurnal.png
   :width: 50%
-.. image:: images/phase1/20260405_theta_diurnal.png
+.. image:: images/20260405_theta_diurnal.png
   :width: 50%
 
 16.05.2026
 
-.. image:: images/phase1/202605161814_wind_diurnal.png
+.. image:: images/202605161814_wind_diurnal.png
   :width: 50%
-.. image:: images/phase1/20260516_theta_diurnal.png
+.. image:: images/20260516_theta_diurnal.png
   :width: 50%
 
 
 At the ground station of the microwave radiometer, we observe the following diurnal cycles:
 
-.. image:: images/phase1/ground_met_diurnal.png
+.. image:: images/ground_met_diurnal.png
   :width: 60%
 
 
@@ -221,32 +221,32 @@ The wind speed and wind direction profiles are constructed using a tiered approa
 
 This yields the following profiles up to 1000 m:
 
-.. image:: images/phase1/202512191525_wspeed_pro.png
+.. image:: images/202512191525_wspeed_pro.png
   :width: 30%
-.. image:: images/phase1/202602211430_wspeed_pro.png
+.. image:: images/202602211430_wspeed_pro.png
   :width: 30%
-.. image:: images/phase1/202602211610_wspeed_pro.png
+.. image:: images/202602211610_wspeed_pro.png
   :width: 30%
-.. image:: images/phase1/202603010230_wspeed_pro.png
+.. image:: images/202603010230_wspeed_pro.png
   :width: 30%
-.. image:: images/phase1/202604051812_wspeed_pro.png
+.. image:: images/202604051812_wspeed_pro.png
   :width: 30%
-.. image:: images/phase1/202605161814_wspeed_pro.png
+.. image:: images/202605161814_wspeed_pro.png
   :width: 30%
 
 In the rotor layer, including turbulence as error bars, interpolated from mast sonics and cup anemometers:
 
-.. image:: images/phase1/202512191525_wspeed_pro_rotor.png
+.. image:: images/202512191525_wspeed_pro_rotor.png
   :width: 30%
-.. image:: images/phase1/202602211430_wspeed_pro_rotor.png
+.. image:: images/202602211430_wspeed_pro_rotor.png
   :width: 30%
-.. image:: images/phase1/202602211610_wspeed_pro_rotor.png
+.. image:: images/202602211610_wspeed_pro_rotor.png
   :width: 30%
-.. image:: images/phase1/202603010230_wspeed_pro_rotor.png
+.. image:: images/202603010230_wspeed_pro_rotor.png
   :width: 30%
-.. image:: images/phase1/202604051812_wspeed_pro_rotor.png
+.. image:: images/202604051812_wspeed_pro_rotor.png
   :width: 30%
-.. image:: images/phase1/202605161814_wspeed_pro_rotor.png
+.. image:: images/202605161814_wspeed_pro_rotor.png
   :width: 30%
 
 
@@ -262,7 +262,7 @@ Combined profiles
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 For a single case-study simulation, we suggest an averaged profile of all cases. The spread and the averaged profile is shown here:
 
-.. image:: images/phase1/profiles_combined.png
+.. image:: images/profiles_combined.png
   :width: 80%
 
 The data can be found in the file: *phase1_average_profile.nc*
@@ -300,3 +300,6 @@ FAQ
  * If you have problems or prefer to create your own upload link, please let the benchmark leads know.
 * How to name the submission file? 
  *  The file name should be ``IEA_WiValdi_ phasenr _ casenr _ solver _ contact .nc``, e.g. ``IEA_WiValdi_phase1_av_WRF_JohnDoe.nc``. 
+* Why are also instantaneous snapshots at specific time steps requested?
+ * We request both instantaneous and time-averaged fields. While our analysis will primarily focus on the time-averaged fields, the instantaneous fields are important for characterizing the resolved turbulence and identifying potential physical mechanisms that may explain differences in the results obtained from the different models.
+ * Instantaneous fields allow us to analyse spatial spectra and investigate the different turbulent scales in more detail, identify coherent structures and flow organization, and perform quadrant analysis to better understand momentum transport in the atmospheric boundary layer and the turbine wake.

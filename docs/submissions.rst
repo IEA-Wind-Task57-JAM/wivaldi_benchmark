@@ -11,16 +11,18 @@ Submission Instructions
 
 .. image:: images/output_domain.png
 
-In this sketch, the yaw misalignment is 0 and therefore Ψ\ :sub:`OPUS1` = Ψ\ :sub:`Wind` (see benchmark phase description for the actual values).
-If any case, the 2D output planes in the wake are perpendicular to the OPUS 1 rotor plane.
+- In this sketch, the yaw misalignment is 0 and therefore Ψ\ :sub:`OPUS1` = Ψ\ :sub:`Wind` (see benchmark phase description for the actual values).
+- In any case, the 2D output planes in the wake are perpendicular to the OPUS 1 rotor plane.
 
-Format of the output files:
+- We request both instantaneous and time-averaged fields. While our analysis will primarily focus on the time-averaged fields, the instantaneous fields are important for characterizing the resolved turbulence and identifying potential physical mechanisms that may explain differences in the results obtained from the different models. 
+
+- Format of the output files:
   - The IEA_WiValdi.nc includes 40 variables for the inflow, at the rotor and in the wake. 
   - When sending back please name it IEA\_WiValdi\_ *phasenr* \_ *casenr* \_ *solver* \_ *contact* .nc.
 
 ..
 
-You can download the file here: https://zenodo.org/records/23807317
+- You can download the file here: https://zenodo.org/records/25185073 (Version 2 with NR=29, as described in FAQ)
 
 .. image:: images/output_format.png
 
