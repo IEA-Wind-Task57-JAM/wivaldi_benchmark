@@ -22,7 +22,7 @@ Submission Instructions
 
 ..
 
-- You can download the file here: https://zenodo.org/records/25185073 (Version 2 with NR=29, as described in FAQ)
+- You can download the file here: https://zenodo.org/records/25392057 (Version 3 including P and RPM, as described in FAQ)
 
 .. image:: images/output_format.png
 
@@ -144,8 +144,9 @@ The last part of the name defines if the values should be instantaneous or time 
    * - Ft
      - chord-tangential force per unit length
      - :math:`\mathrm{N\,m^{-1}}`
+  
 
-In addition we ask for the rotor thrust T (N) and torque Q (N m). Here both fields are of the format (nwt, type).
+In addition we ask for the rotor thrust T (N), torque Q (N m), power P (W) and RPM (1/min). These fields are of the format (nwt, type).
 
 
 **Wake variables:**
@@ -209,7 +210,7 @@ In addition we ask for the rotor thrust T (N) and torque Q (N m). Here both fiel
 
 -----------------------------------------------
 
-In the following, all 40 variables are listed:
+In the following, all 42 variables are listed:
 
   inflow_u_inst(time, y, z_BL) float32 [m/s]
       inflow instantaneous u velocity component at -2D
@@ -285,6 +286,12 @@ In the following, all 40 variables are listed:
       included=false, all NaN
   rotor_Q(nwt, type) float32 [N m]
       Torque - one value per wind turbine in N m
+      included=false, all NaN
+  rotor_P(nwt, type) float32 [W]
+      Power - one value per wind turbine in W
+      included=false, all NaN   
+  rotor_RPM(nwt, type) float32 [1/min]
+      RPM - one value per wind turbine in 1/min
       included=false, all NaN
   wake_u_inst(time, y, z_WT, pos) float32 [m/s]
       wake instantaneous u velocity component at wake planes 0.5 to 4D behind upwind turbine and 0.5 to 10D behind downwind turbine in 0.5D steps

@@ -18,7 +18,7 @@ Logistics
 * Zenodo data link:  `https://zenodo.org/records/23778805 <https://zenodo.org/records/23778805?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6ImMxZjMwOTM1LWVhZGYtNDA2NC05NTMyLTUzZTdmZGJjYzEwNSIsImRhdGEiOnt9LCJyYW5kb20iOiIyNzVmODBmOGJkMDg4MDAzM2IxYWFmNWUzMWRiMTBjZCJ9.Gi8sqjCBkktLV3XT94l-PuUEFZ8EaeamSoHarZ90CYsT20rEwsJh52PpHmDnTkJFq7tmeMyNc5tfFAL6aaDrEQ>`_
 * :doc:`/turbine_model` description
 * :doc:`/submissions`
-* Submission NetCDF template: https://zenodo.org/records/23807317
+* Submission NetCDF template: https://zenodo.org/records/25392057
 * Submission upload directory: 'https://syncandshare.desy.de/index.php/s/5zaScPqE8K7TFTD'
 
 ..
@@ -303,3 +303,5 @@ FAQ
 * Why are also instantaneous snapshots at specific time steps requested?
  * We request both instantaneous and time-averaged fields. While our analysis will primarily focus on the time-averaged fields, the instantaneous fields are important for characterizing the resolved turbulence and identifying potential physical mechanisms that may explain differences in the results obtained from the different models.
  * Instantaneous fields allow us to analyse spatial spectra and investigate the different turbulent scales in more detail, identify coherent structures and flow organization, and perform quadrant analysis to better understand momentum transport in the atmospheric boundary layer and the turbine wake.
+* Can we add the power and RPM of the turbines to the submission file?
+ * Yes, upon multiple requests, it is added now in ``output_file_IEA_final_v3.nc`` here https://zenodo.org/records/25392057. 
