@@ -268,7 +268,7 @@ For a single case-study simulation, we suggest an averaged profile of all cases.
 The data can be found in the file: *phase1_average_profile.nc*
 
 
-FAQ
+Q&A
 ------------------
 
 * Which case do I simulate?
@@ -305,3 +305,15 @@ FAQ
  * Instantaneous fields allow us to analyse spatial spectra and investigate the different turbulent scales in more detail, identify coherent structures and flow organization, and perform quadrant analysis to better understand momentum transport in the atmospheric boundary layer and the turbine wake.
 * Can we add the power and RPM of the turbines to the submission file?
  * Yes, upon multiple requests, it is added now in ``output_file_IEA_final_v3.nc`` here https://zenodo.org/records/25392057. 
+* Is rotor power P in the output file supposed to be electrical or rotor power?
+ * It is the electrical power.
+* Shaft tilt, precone and overhang are not listed. Should I took the NREL 5 MW values (5 \°, 2.5 \°, 5 m)?
+ * Yes. But we also do not expect it to have a large impact on the results.
+*  Is :math:`x = 0` at the rotor plane or at the tower base? 
+ * Please use the rotor plane.
+*  Regarding the temporal output: 11 time steps with snapshots every minute from :math:`t_0` to :math:`t_0 + 10` min, with the averages taken over those 10 minutes, is this correct?
+ * Yes, please use an online calculation for the time averaging if possible. If not, average over the 11 time steps you have as snapshots.
+*  Do you have a preference for sign convention Fn and Ft?
+ * Yes, positive in positive x-direction just like the wind speed (:math:`F_n>0` when :math:`loading>0`).
+
+   

@@ -3,7 +3,7 @@ Submission Instructions
 
 
 - Domain layout: the participants are free to choose the resolution and domain size which they assume as suitable for their individual setup and fluid solver, as long as the requirements for the output files can be fulfilled (see details below)
-- The coordinate system for the output files is the turbine fixed frame OPUS1 (X\ :sub:`OPUS1`; Y\ :sub:`OPUS1`):
+- The coordinate system for the output files is the turbine (rotor-plane) fixed frame of OPUS1 (X\ :sub:`OPUS1`; Y\ :sub:`OPUS1`):
 
 .. image:: images/coordinate_system.png
      :scale: 50%
@@ -15,6 +15,8 @@ Submission Instructions
 - In any case, the 2D output planes in the wake are perpendicular to the OPUS 1 rotor plane.
 
 - We request both instantaneous and time-averaged fields. While our analysis will primarily focus on the time-averaged fields, the instantaneous fields are important for characterizing the resolved turbulence and identifying potential physical mechanisms that may explain differences in the results obtained from the different models. 
+- In case your model is able to do an online time averaging, please use it. Otherwise, average over the 11 snapshots.
+- In case you want to include shaft tilt, precone or overhang, we refer to the values of the NREL 5MW (shaft tilt = 5\°, precone = 2.5\°, overhang = 5 m)
 
 - Format of the output files:
   - The IEA_WiValdi.nc includes 40 variables for the inflow, at the rotor and in the wake. 
@@ -22,7 +24,7 @@ Submission Instructions
 
 ..
 
-- You can download the file here: https://zenodo.org/records/25392057 (Version 3 including P and RPM, as described in FAQ)
+- You can download the file here: https://zenodo.org/records/25392057 (Version 3 including P and RPM)
 
 .. image:: images/output_format.png
 
@@ -120,6 +122,8 @@ The last part of the name defines if the values should be instantaneous or time 
     - rad defines the number or radial points on one blade (first at 2m, no value at hub, up to 58m (D/2) for 116m rotor diameter)
     - type defines the output type with 0=10min time averaged, 1=10min min, 2=10min max, 3=standard deviation
 
+Comment: Fn is positive in streamwise direction (when the loading is positive).
+
 - Following rotor variables are included:
 
 .. list-table::
@@ -147,6 +151,7 @@ The last part of the name defines if the values should be instantaneous or time 
   
 
 In addition we ask for the rotor thrust T (N), torque Q (N m), power P (W) and RPM (1/min). These fields are of the format (nwt, type).
+Here the power corresponds to the electrical power.
 
 
 **Wake variables:**
