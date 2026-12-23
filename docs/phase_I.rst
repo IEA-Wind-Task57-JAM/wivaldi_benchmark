@@ -11,7 +11,7 @@ Logistics
 .. 
 
 * Start Date: **02.11.2026**
-* Submission Date: **24.12.2026**
+* Submission Date: **06.01.2027**
 
 ..   
 
